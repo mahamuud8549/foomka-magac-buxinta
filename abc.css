@@ -1,0 +1,22 @@
+body {
+  background-color: lightblue;
+}
+
+.row {
+  display: flex;
+}
+
+.col {
+  flex-basis: 33%;
+  background-color: white;
+  margin: 5px;
+}
+
+.box-c {
+  width: 350px;
+  height: 150px;
+  background: green;
+  border-style: dashed;
+  border-width: 4px;
+  border-color: red;
+}

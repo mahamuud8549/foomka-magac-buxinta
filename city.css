@@ -1,0 +1,17 @@
+h1{
+	color: white;
+}
+p{
+	color: ghostwhite;
+}
+body{
+	background-image: url('15.jpeg');
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+ol{
+	color: white;
+}
+ul{
+	color: white;
+}
